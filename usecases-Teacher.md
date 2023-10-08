@@ -2,7 +2,7 @@ As a teacher, you may be working freelance with your own private students or for
 
 You may be working on-line, or travelling to different locations. You may need to share Zoom accounts or classrooms with other teachers. You may have to send out your own invoices, arrange for payment in advance, or simply inform a school about the hours that you have worked, and with which classes and students.
 
-[ **[Register as a Teacher](https://github.com/jazyx/timetable/wiki/register/Teacher)** ]
+[ **[Register as a Teacher](https://github.com/jazyx/timetable/wiki/register-Teacher)** ]
 
 With a free account, you can:
 1. Set your weekly and daily working hours
